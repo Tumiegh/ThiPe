@@ -1,6 +1,6 @@
-# SYNTRA
+# ThiPe
 
-SYNTRA is an AI-powered personal organisation and knowledge management MVP. It turns
+ThiPe is an AI-powered personal organisation and knowledge management MVP. It turns
 unstructured notes into reviewed, actionable tasks and identifies potential relationships
 between existing work through Connection Radar.
 
@@ -23,17 +23,32 @@ between existing work through Connection Radar.
 
 ## Repository structure
 
-The implementation will follow this planned structure:
+The initial repository structure is:
 
 ```text
 backend/
+└── app/
+    ├── api/
+    │   └── routes/
+    ├── models/
+    ├── schemas/
+    └── services/
 frontend/
 samples/
 docs/
-.github/
 ```
 
 ## Development
 
-Detailed setup instructions will be added as the project foundation is implemented.
+### Frontend
+
+The React + Vite frontend setup is documented in [frontend/README.md](frontend/README.md).
+
+### Backend
+
+Backend dependencies are listed in `backend/requirements.txt`. Create and activate a
+virtual environment, then install them with `pip install -r backend/requirements.txt`.
+Copy the root `.env.example` to `.env` for local settings; put any real API key only
+in `.env`.
+
 Development is tracked through GitHub milestones and issues in this repository.

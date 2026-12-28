@@ -1,0 +1,21 @@
+# Local environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node and frontend build output
+node_modules/
+dist/
+
+# Local databases and key material
+*.db
+*.sqlite
+*.sqlite3
+*.pem
+*.key
